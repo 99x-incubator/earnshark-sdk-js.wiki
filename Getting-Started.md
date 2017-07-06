@@ -25,12 +25,12 @@
 <br><br>&emsp;&emsp;&emsp;&emsp;&emsp;_**i.**_ Go to ‘API Integration’
 <br><br>![](https://raw.githubusercontent.com/keshav1002/earnshark-sdk-js/master/SDK%20Images/1.png)
 <br><br>&emsp;&emsp;&emsp;&emsp;_**ii.**_ Click on ‘Account Endpoint Integration’, and you will find the key and product_id &emsp;&emsp;&emsp;&emsp;available in the URL
-<br><br>![](https://lh4.googleusercontent.com/ceNn5fceoypUOLWqmT0xChb0JTD6cH8Xktzl4A6Np91t8v97iGT3N5Gfm4WJhMOHn8cqNeYab_0Sn4o=w1440-h794)
+<br><br>![](https://raw.githubusercontent.com/keshav1002/earnshark-sdk-js/master/SDK%20Images/2.jpg)
 <br><br>
 **6.** The License ID and key can be found by logging in to your EarnShark dashboard and then,
 <br><br>&emsp;&emsp;&emsp;&emsp;_**i.**_ Go to ‘License Settings’
-<br><br>![](https://lh5.googleusercontent.com/JyBDkY628nOF-ajy-gWjp3qKcFmq_W3SS33xIFD6UCOh0Gxvnu3cgTkDBrt7t3glaowGQ3dEy2sERx4=w1440-h794-rw)
+<br><br>![](https://raw.githubusercontent.com/keshav1002/earnshark-sdk-js/master/SDK%20Images/3.png)
 <br><br>&emsp;&emsp;&emsp;&emsp;_**ii.**_ Click the link button for the license you need
-<br><br>![](https://lh3.googleusercontent.com/2K1Jzp9qQvFIWaVvIuBIucU0DawwY9WDO6j-E0qtzOS4S5zD_GW-wLMCcaW38jLbv5UHx7kAduA94qY=w1440-h794)
+<br><br>![](https://raw.githubusercontent.com/keshav1002/earnshark-sdk-js/master/SDK%20Images/4.png)
 <br><br>&emsp;&emsp;&emsp;&emsp;_**iii.**_ You will find the key and id available in the URL
-<br><br>![](https://lh3.googleusercontent.com/f8xRqyLv7OSKbVoQOt9z86PaqODQ0YStk0x8Qabt4VRBy9Gux4IdNqBj3dqPKHPxz2PTQyztim83WZc=w1440-h794)
+<br><br>![](https://raw.githubusercontent.com/keshav1002/earnshark-sdk-js/master/SDK%20Images/5.png)
