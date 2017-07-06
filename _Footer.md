@@ -1,1 +1,1 @@
-Learn more at <a href="earnshark.com">earnshark.com</a>
+Learn more at <a href="http://earnshark.com/">earnshark.com</a>
