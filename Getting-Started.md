@@ -1,24 +1,30 @@
 **1.** Node.js Runtime Environment is required. If it is not available download it from, https://nodejs.org/en/ and install it. (This will also install the Node Package Manager required for step 2)
 
 **2.** To install the EarnShark package, type the code below in your command prompt
-<br><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`npm install earnshark-sdk`
+```cmd
+npm install earnshark-sdk
+```
 
 **3.** Require the module in node.js, type the code below,
-<br><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var earnsharknpm = require(‘earnshark-sdk’);`
+```node
+var earnsharknpm = require(‘earnshark-sdk’);
+```
 
 **4.** If you need to switch in between Debug and Live modes, use the following function,
-<br><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`earnsharknpm.isTest(true);`
+```node
+earnsharknpm.isTest(true);
+```
 
 **5.** These are some of the ID's required for the methods 
-<br><br>
+```node
+var earnsharknpm = require('earnshark-sdk');
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`js var earnsharknpm = require('earnshark-sdk');`
+var key = 'YOUR KEY FROM EarnShark Dashboard';
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var key = 'YOUR KEY FROM EarnShark Dashboard';`
+var account_id = 'ACCOUNT_ID';
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var account_id = 'ACCOUNT_ID';`
-
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var product_id = 'PRODUCT_ID'; // integer`
+var product_id = 'PRODUCT_ID'; // integer
+```
 
 <br><br>
 **5.** The Product ID and key can be found by logging in to your EarnShark dashboard and then,
