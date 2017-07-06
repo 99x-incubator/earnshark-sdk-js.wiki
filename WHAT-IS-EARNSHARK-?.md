@@ -1,7 +1,5 @@
 ![EarnShark Logo](https://app.earnshark.com/images/logo-dark_bit_big.png)
 
-# WHAT IS EARNSHARK ? #
- 
 EarnShark is an easy-to-use, robust SaaS Subscription Management Platform. Easily sell your SaaS Apps Online through our easy to use Self Sign-Up Capabilities, with integrated Payment Gateways, Get Statistics and monitor Apps’ financial health through our online portal.
  
 ## Objectives ##
