@@ -1,1 +1,24 @@
-Welcome to the earnshark-sdk-js wiki!
+![EarnShark Logo](https://app.earnshark.com/images/logo-dark_bit_big.png) 
+
+<p align='center'> <b>Welcome to the earnshark-sdk-js wiki!</b> </p>
+
+## Quick Navigation
+<table align="center">
+<tr>
+<th> Overview </th>
+<th> Getting Started </th>
+<th> How it works </th>
+</tr>
+
+<tr>
+<td align="center"> <img src= "http://openreferral.org/wp-content/uploads/2015/02/icon_19374-300x300.png" align="center" alt="overviewIcon" height="150" width="150"> </td>
+<td align="center">  <img src="http://simpleicon.com/wp-content/uploads/rocket.png" alt="rocketIcon" height="150" width="150"> </td>
+<td align="center"> <img src="https://image.flaticon.com/icons/svg/53/53158.svg" align="center" alt="insiderIcon" height="150" width="150"> </td>
+</tr>
+
+<tr>
+<td> [[What-is-EarnShark]] </td>
+<td>[[Getting-Started]]</td>
+<td>[[How it Works?]]</td>
+</tr>
+</table>
