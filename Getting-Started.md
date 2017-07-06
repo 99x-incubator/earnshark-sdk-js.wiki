@@ -12,7 +12,7 @@
 **5.** These are some of the ID's required for the methods 
 <br><br>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var earnsharknpm = require('earnshark-sdk');`
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`js var earnsharknpm = require('earnshark-sdk');`
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`var key = 'YOUR KEY FROM EarnShark Dashboard';`
 
