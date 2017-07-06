@@ -1,6 +1,6 @@
 ![EarnShark Logo](https://app.earnshark.com/images/logo-dark_bit_big.png) 
 
-<p align='center'> <b>Welcome to the earnshark-sdk-js wiki!</b> </p>
+<h3>Welcome to the earnshark-sdk-js wiki! </h3>
 
 ## Quick Navigation
 <table align="center">
