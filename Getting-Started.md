@@ -25,7 +25,7 @@
 <br><br>&emsp;&emsp;&emsp;&emsp;_**i.**_ Go to ‘API Integration’
 <br><br>![](https://lh5.googleusercontent.com/X8xpNN0AmHnNVmVQtsgE0VxJGe1Vw4EIS4lpK1oyV9iTnJDE19xO_jsen1ZKUMGysAwUGyiS_r7Ld44=w1440-h794-rw)
 <br><br>&emsp;&emsp;&emsp;&emsp;_**ii.**_ Click on ‘Account Endpoint Integration’, and you will find the key and product_id available in the URL
-![](https://lh4.googleusercontent.com/ceNn5fceoypUOLWqmT0xChb0JTD6cH8Xktzl4A6Np91t8v97iGT3N5Gfm4WJhMOHn8cqNeYab_0Sn4o=w1440-h794)
+<br><br>![](https://lh4.googleusercontent.com/ceNn5fceoypUOLWqmT0xChb0JTD6cH8Xktzl4A6Np91t8v97iGT3N5Gfm4WJhMOHn8cqNeYab_0Sn4o=w1440-h794)
 <br><br>
 **6.** The License ID and key can be found by logging in to your EarnShark dashboard and then,
 <br><br>&emsp;&emsp;&emsp;&emsp;_**i.**_ Go to ‘License Settings’
