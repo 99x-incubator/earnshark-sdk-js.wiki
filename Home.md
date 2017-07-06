@@ -21,4 +21,10 @@
 <td>[[Getting-Started]]</td>
 <td>[[How it Works?]]</td>
 </tr>
+
+<tr>
+<td>Introducing EarnShark - Why we built it, what it does and how it is unique.  </td>
+<td>A step-by-step guide on completing the prerequisites to use EarnShark SDK. </td>
+<td>Basic technical information about how EarnShark SDK works and how to use it. </td>
+</tr>
 </table>
