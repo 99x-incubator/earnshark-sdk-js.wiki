@@ -1,4 +1,4 @@
-**1.** Node.js Runtime Environment is required. If it is not available download it from, https://nodejs.org/en/ and install it.
+**1.** Node.js Runtime Environment is required. If it is not available download it from, https://nodejs.org/en/ and install it. (This will also install the Node Package Manager required for step 2)
 
 **2.** To install the EarnShark package, type the code below in your command prompt
 <br><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;`npm install earnshark-sdk`
