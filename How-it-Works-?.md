@@ -3,7 +3,7 @@ _On how to find your Key and product_id, check 'Getting Started' chapter._
 ***
 
 
-**Methods Available**
+# **Methods Available**
 
 1.	Get Account Information
 2.	Get License Information
@@ -14,14 +14,15 @@ _On how to find your Key and product_id, check 'Getting Started' chapter._
 7.	Renew Subscription 
 
 ***
-###**1. Get Account Information**
+###1. Get Account Information
 You can retrieve information about a particular account/subscription by using this method.
-<br><br>`earnsharknpm.getAccountInformation(product_id,key,account_id).then(function(data){`
-    <br>&nbsp;&nbsp;&nbsp;&nbsp;`console.log(data)`
-<br>`},function(err){`
-    <br>&nbsp;&nbsp;&nbsp;&nbsp;`console.log(err)`
-<br>`});`
-<br><br>
+```node
+earnsharknpm.getAccountInformation(product_id,key,account_id).then(function(data){
+    console.log(data)
+},function(err){
+    console.log(err)
+});
+```
 
 ###  **2. Get License Information**
 You can retrieve information on a particular license, by the using this method.
